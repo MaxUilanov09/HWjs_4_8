@@ -1,0 +1,23 @@
+{
+  "name": "hwjs_4_8",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaxUilanov09/HWjs_4_8.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MaxUilanov09/HWjs_4_8/issues"
+  },
+  "homepage": "https://github.com/MaxUilanov09/HWjs_4_8#readme",
+  "description": "",
+  "dependencies": {
+    "parcel": "^2.16.3"
+  }
+}
